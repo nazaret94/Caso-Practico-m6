@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Yellowtail&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Henny+Penny&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap');
+
+.contenido{
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    align-items: center;   
+    color: #F4EEFF;  
+}
+
+.contenido h1{
+    font-family: "Yellowtail", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 50px;
+    margin: 12px;
+    margin-bottom: 1px;
+}
+
+.contenido p{
+    font-family: "Sour Gummy", sans-serif;
+    margin: 1px;
+    
+}
+
+.contenido h2{
+    font-family: "Sour Gummy", sans-serif;
+    margin: 1px;
+    font-size: 40px;
+}
+
+.usuario-lista {
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+    gap: 20px;
+    padding: 10px;
+}
+
+.usuario-card {
+    width: 100%;
+    border: 1px solid #EEF1FF;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    background: #EEF1FF;
+}
+
+.usuario-card h2 {
+    color: #696FC7;
+    font-size: 30px;
+}
+
+.usuario-card p {
+    color: #5D688A;
+}
